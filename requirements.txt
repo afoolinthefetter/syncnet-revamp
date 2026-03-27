@@ -1,0 +1,19 @@
+# SyncNet — Modern Python 3 requirements
+# Tested with Python 3.10+
+
+# Core deep learning
+torch>=2.1.0
+torchaudio>=2.1.0
+
+# Vision / video
+opencv-python>=4.8.0
+
+# Scene detection (>=0.6 required — fixes tuple assignment bug in older versions)
+scenedetect>=0.6.1
+
+# Numerics
+numpy>=1.24.0
+scipy>=1.11.0
+
+# Optional: faster video reading
+# av>=11.0.0
